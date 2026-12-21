@@ -1,15 +1,15 @@
 {
 	"name": "@tstibbs/smart-home-integration-functions",
 	"private": true,
-	"engines": {
-		"node": ">=22",
-		"pnpm": ">=11.7",
-		"npm": "9999.9.9-use-pnpm"
-	},
 	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "26",
+			"onFail": "error"
+		},
 		"packageManager": {
 			"name": "pnpm",
-			"version": ">=11.8 <12",
+			"version": "12",
 			"onFail": "error"
 		}
 	},
